@@ -22,7 +22,7 @@
 ## 作り方
 
 [GitHub Spec Kit](https://github.com/github/spec-kit) を使った仕様駆動開発で、
-Claude Code と一緒に、要件定義から順に作っています。
+要件定義から順に作っています。
 
 | 段階 | 試験でいうと | ファイル |
 |---|---|---|
